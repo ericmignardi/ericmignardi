@@ -14,10 +14,10 @@ My programming background is what I bring on top of the certifications. I'm comf
 
 ### Skills
 
-- **Support & troubleshooting:** Windows 10/11, hardware and OS troubleshooting, user support and clear communication with non-technical people
-- **Systems administration (home lab):** Windows Server 2025, Active Directory, Group Policy, NTFS permissions, print server, AD Certificate Services, WinRM remote management
+- **Support & troubleshooting:** Windows 10/11, hardware and OS troubleshooting, layer-by-layer network troubleshooting, user support and clear communication with non-technical people
+- **Systems administration (home lab):** Windows Server 2025, Active Directory, Group Policy, NTFS permissions, print server, AD Certificate Services, WinRM remote management, AD sign-in for network devices over LDAPS
 - **Help desk & IT asset management (home lab):** osTicket (ticket triage, SLAs, internal notes, escalation, written resolutions), Snipe-IT (asset lifecycle, check-out/check-in, licences, custom fields)
-- **Networking:** TCP/IP, DNS, DHCP, LDAP/LDAPS and networking fundamentals
+- **Networking:** TCP/IP, DNS, DHCP, routing and static routes, firewall rules and logs (OPNsense), remote-access VPN (OpenVPN), LDAP/LDAPS, packet analysis (Wireshark)
 - **Virtualization & containers:** VMware Workstation, Docker, Docker Compose
 - **Scripting & automation:** PowerShell (modules, CIM/WMI, REST APIs, Pester tests), Git & GitHub
 - **Tools:** Vercel hosting, Claude Code
@@ -38,6 +38,7 @@ My programming background is what I bring on top of the certifications. I'm comf
 | --- | --- | --- |
 | [Help Desk-in-a-Box](https://github.com/ericmignardi/helpdesk-in-a-box) | Help desk home lab for a fictional 25-person Hamilton manufacturer: a Windows Server 2025 domain with OUs, security groups, Group Policy (password/lockout, drive maps, printer and software deployment), DNS, DHCP and NTFS file shares, plus an osTicket help desk that staff sign in to with their AD accounts over secure LDAP. Includes 10 documented support tickets (lockouts, permissions, GPO scope, DNS, printing, service accounts) worked from report to resolution | Windows Server 2025, AD DS, Group Policy, AD CS, osTicket, Docker, PowerShell, VMware |
 | [IT Asset Inventory](https://github.com/ericmignardi/it-asset-inventory) | IT asset management for the same company: Snipe-IT in Docker tracks every computer, laptop, tablet and printer, and a PowerShell module I built with Claude Code collects real hardware details from domain computers over WinRM (enabled by Group Policy, limited to the DC) and syncs them to Snipe-IT through its REST API, matching by serial number and flagging conflicts instead of creating duplicates. Covered by 48 Pester tests. Includes 5 documented asset tickets (new-hire laptop, offboarding return, slow-PC diagnosis from inventory data, lost laptop, serial mismatch) and a traced, documented fix for a bug in Snipe-IT's API | Snipe-IT, Docker Compose, MariaDB, PowerShell, CIM/WinRM, REST API, Pester, Group Policy, Active Directory, osTicket |
+| [Remote-Access VPN & Network Troubleshooting Lab](https://github.com/ericmignardi/remote-access-vpn-lab) | Work-from-home access for the same company: an OPNsense firewall at the edge of the office network runs an OpenVPN server, and staff sign in with their AD accounts over LDAPS, limited to a VPN security group and checked through a least-privilege service account. From a simulated home network, the VPN gives them the file shares, internal DNS and Group Policy. Includes Wireshark captures (DHCP, DNS, the TCP handshake, SMB, a firewall drop, the tunnel from outside and inside) and 5 documented network tickets worked layer by layer: a blocked VPN port, a missing return route, DNS not pushed to clients, group-based access, and a firewall that couldn't resolve its own domain controller | OPNsense, OpenVPN, Active Directory, LDAPS, Windows Server 2025, Wireshark, PowerShell, VMware, osTicket |
 
 ### Contact
 
